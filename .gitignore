@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Godot-generated files
+.godot/
+*.import
+Godot_v*-stable_linux.x86_64
+
+# Local catalog downloads and scratch files
+data/raw/
+*.tmp

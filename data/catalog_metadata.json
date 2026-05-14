@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-05-13T01:24:30.202896+00:00",
+  "source": "Gaia Catalogue of Nearby Stars via GAVO TAP",
+  "source_url": "https://dc.g-vo.org/gcns/q/cone/form",
+  "tap_url": "https://dc.g-vo.org/tap/sync",
+  "catalog": "Gaia Catalogue of Nearby Stars, Gaia EDR3 GCNS",
+  "license_note": "Credit the Gaia mission and GCNS/GAVO data service in builds.",
+  "radius_pc": 25.0,
+  "row_count": 5111,
+  "coordinate_frame": "GCNS Galactic Cartesian xcoord_50/ycoord_50/zcoord_50 in parsecs; Godot maps this as X, vertical Z, and -Y for a horizontal galactic plane.",
+  "fields": [
+    "id",
+    "name",
+    "source_id",
+    "ra_deg",
+    "dec_deg",
+    "parallax_mas",
+    "distance_pc",
+    "position_pc",
+    "g_mag",
+    "bp_mag",
+    "rp_mag",
+    "bp_rp",
+    "color_hex",
+    "render_radius"
+  ]
+}
